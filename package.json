@@ -1,6 +1,6 @@
 {
   "name": "tw-scaffold",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Tailwind starter template generator",
   "bin": {
     "create-chiae-template": "./bin/index.js"
