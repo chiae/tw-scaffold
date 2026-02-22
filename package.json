@@ -1,0 +1,25 @@
+{
+  "name": "tw-scaffold",
+  "version": "1.0.0",
+  "description": "Tailwind starter template generator",
+  "bin": {
+    "create-chiae-template": "./bin/index.js"
+  },
+  "files": [
+    "bin",
+    "template"
+  ],
+  "type": "module",
+  "keywords": [
+    "template",
+    "starter",
+    "tailwind",
+    "chiae"
+  ],
+  "author": "chiae",
+  "license": "MIT",
+  "dependencies": {
+    "fs-extra": "^11.3.3",
+    "inquirer": "^13.2.5"
+  }
+}
